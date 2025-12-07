@@ -1,0 +1,42 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "1. COMPILER (Build)",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",                           // Active le mode debug
+                "${workspaceFolder}/src/*.cpp", // PREND TOUS LES FICHIERS DU DOSSIER SRC (Main + Button)
+                "-I${workspaceFolder}/include", // Regarde dans ton dossier include propre
+                "-L${workspaceFolder}/lib",     // Regarde dans ton dossier lib propre
+                "-o",
+                "${workspaceFolder}/bin/TheDuoParadox.exe", // Crée l'exe dans bin
+                "-lsfml-graphics",
+                "-lsfml-window",
+                "-lsfml-system",
+                "-lsfml-audio",
+                "-lsfml-network"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        },
+        {
+            "label": "2. LANCER (Run)",
+            "type": "shell",
+            "command": "${workspaceFolder}/bin/TheDuoParadox.exe",
+            "dependsOn": "1. COMPILER (Build)", // Compile avant de lancer
+            "options": {
+                "cwd": "${workspaceFolder}/bin" // IMPORTANT : Dit au jeu que son dossier de travail est 'bin' (pour trouver les assets)
+            },
+            "presentation": {
+                "focus": true,
+                "panel": "shared"
+            }
+        }
+    ]
+}

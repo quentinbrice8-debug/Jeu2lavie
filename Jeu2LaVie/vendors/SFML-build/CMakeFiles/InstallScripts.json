@@ -1,0 +1,14 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/maxim/OneDrive/Maxime/Devoir/CESI/CESI A2/Bloc POO/Jeu2LaVie/SFML-build/cmake_install.cmake",
+		"C:/Users/maxim/OneDrive/Maxime/Devoir/CESI/CESI A2/Bloc POO/Jeu2LaVie/SFML-build/src/SFML/cmake_install.cmake",
+		"C:/Users/maxim/OneDrive/Maxime/Devoir/CESI/CESI A2/Bloc POO/Jeu2LaVie/SFML-build/src/SFML/System/cmake_install.cmake",
+		"C:/Users/maxim/OneDrive/Maxime/Devoir/CESI/CESI A2/Bloc POO/Jeu2LaVie/SFML-build/src/SFML/Main/cmake_install.cmake",
+		"C:/Users/maxim/OneDrive/Maxime/Devoir/CESI/CESI A2/Bloc POO/Jeu2LaVie/SFML-build/src/SFML/Window/cmake_install.cmake",
+		"C:/Users/maxim/OneDrive/Maxime/Devoir/CESI/CESI A2/Bloc POO/Jeu2LaVie/SFML-build/src/SFML/Network/cmake_install.cmake",
+		"C:/Users/maxim/OneDrive/Maxime/Devoir/CESI/CESI A2/Bloc POO/Jeu2LaVie/SFML-build/src/SFML/Graphics/cmake_install.cmake",
+		"C:/Users/maxim/OneDrive/Maxime/Devoir/CESI/CESI A2/Bloc POO/Jeu2LaVie/SFML-build/src/SFML/Audio/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
